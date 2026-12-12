@@ -4,6 +4,8 @@
 
 A Telegram ordering bot for cafes, restaurants and bakeries: customers browse the menu, build a cart, choose delivery or pickup, leave their contact details, and the owner gets every confirmed order instantly in Telegram.
 
+![Cafe order bot: pick items, cart and total, owner gets the order](docs/screenshot.jpg)
+
 ## Features
 
 - Menu by category (drinks, bakery, hot food) with prices
@@ -40,6 +42,15 @@ python -m unittest discover -s tests -v
 
 Edit `MENU_CATEGORIES` in `bot.py` to set your own items and prices; change the delivery fee, contact text and FAQ in the same file. Common extras: Google Sheets order log, payments, multiple languages, opening-hours checks.
 
-See also: [Telegram booking & FAQ bot demo](https://github.com/eliotlastdance00-art/telegram-booking-bot-demo).
+## More demos
+
+- [Telegram booking & FAQ bot](https://github.com/eliotlastdance00-art/telegram-booking-bot-demo)
+- [Telegram lead bot with Google Sheets](https://github.com/eliotlastdance00-art/telegram-sheets-lead-bot-demo)
 
 Built with [python-telegram-bot](https://python-telegram-bot.org/) v22. MIT license.
+
+## Want a bot like this for your business?
+
+I build custom Telegram bots for cafes, salons, shops and service businesses: bookings, orders, lead forms, Google Sheets, admin notifications and 24/7 hosting.
+
+<a href="https://www.fiverr.com/s/zAzbLoe"><img src="https://img.shields.io/badge/Order%20on%20Fiverr-1DBF73?style=for-the-badge&logo=fiverr&logoColor=white" alt="Order on Fiverr" /></a>
